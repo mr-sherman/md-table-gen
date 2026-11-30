@@ -16,9 +16,10 @@ pip install markdown-table-gen
 ```
 
 ## How To Use It
- 1. Import it an instantiate it by giving it the column names
- 2. Add the rows
- 3. Generate the text
+ 1. Import it
+ 2. Instantiate the MDTableGenerator the class, giving it the column names
+ 3. Add the rows
+ 4. Generate the text
 
 ### Can I get an example?
 Yes, you can!
